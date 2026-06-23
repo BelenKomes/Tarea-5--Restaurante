@@ -1,0 +1,24 @@
+@media(min-width: 1000px) {
+    .sección-menú {
+        display: flex;
+        flex-flow: row;
+        height: 700px;
+    }
+
+    .menú-contenedor-imagen {
+        height: 100%;
+        flex: 1;
+    }
+
+    .menú-contenedor-texto {
+        flex: 2;
+    }
+
+    .solo-escritorio {
+        display: block;
+    }
+
+    .solo-móvil {
+        display: none;
+    }
+}

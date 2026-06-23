@@ -1,0 +1,21 @@
+@font-face {
+    font-family: 'Palanquin-dark';
+    src: url("../fuentes de letra/PalanquinDark-Regular.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Assistant';
+    src: url("../fuentes de letra/Assistant-ExtraBold.ttf");
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Herr von Muellerhoff';
+    src: url("../fuentes de letra/HerrVonMuellerhoff-Regular.otf");
+    font-weight: normal;
+    font-style: normal;
+}
+

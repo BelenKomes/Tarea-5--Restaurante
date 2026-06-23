@@ -1,0 +1,55 @@
+#hero-section {
+    background: url("../assets/PNG/menú/café de cerca.jpg") top / cover;
+}
+
+.sección-menú {
+    display: flex;
+    flex-flow: column;
+    background-color: #FFF;
+    height: 900px;
+}
+
+.menú-contenedor-imagen {
+    height: 400px;
+}
+
+.menú-contenedor-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.menú-contenedor-texto {
+    display: flex;
+    flex-flow: column;
+}
+
+.contenedor-título-sección {
+    font-family: 'Assistant', Arial, sans-serif;
+    font-size: 2em;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.4em;
+}
+
+.contenedor-productos {
+    flex: 1;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.producto {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 1.1em;
+    padding: 20px 0;
+}
+
+.solo-escritorio {
+    display: none;
+}

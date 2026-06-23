@@ -1,0 +1,398 @@
+html,
+body {
+    margin: 0;
+    font-family: Helvetica, Arial, sans-serif;
+    background-color: #262626;
+}
+
+.solo-escritorio {
+    display: none;
+}
+
+#hero-section {
+    display: flex;
+    flex-flow: column;
+    height: 100vh;
+    padding: 0;
+    color: #FFF;
+    background: url("../assets/PNG/página principal/mesa negra.jpg") top center / cover;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+#logo {
+    font-family: 'Palanquin-dark', sans-serif;
+    font-size: 1.4em;
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+    letter-spacing: 0.1em;
+}
+
+#contenedor-links {
+    display: flex;
+    align-items: center;
+}
+
+/* Barra de navegación */
+#contenedor-links ul {
+    font-size: 1.1em;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+#contenedor-links ul * {
+    list-style-type: none;
+    letter-spacing: 0.1em;
+    font-weight: 100;
+
+    text-decoration: none;
+    color: #FFF;
+}
+
+#contenedor-links ul li {
+    margin: 8px;
+    font-size: 0.6em;
+}
+
+#contenedor-links ul li.página-actual {
+    text-decoration: underline;
+    text-underline-offset: 0.35em;
+    text-decoration-thickness: 1.5px;
+}
+
+/* Tarjeta de presentación */
+#contenedor-tarjeta-presentación {
+    flex: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+}
+
+#contenedor-tarjeta-presentación * {
+    text-align: center;
+}
+
+/* Títulos y subtítulos */
+.sobre-imagen>.contenedor-primera-palabra {
+    color: #C49868;
+}
+
+.sobre-imagen>.contenedor-resto-del-texto {
+    color: #FFF;
+}
+
+.sobre-texto {
+    color: #C4B272;
+}
+
+.sobre-texto>.contenedor-resto-del-texto {
+    color: #000;
+}
+
+/* Contenedor del título */
+#título {
+    font-size: 30px;
+    display: block;
+    margin: 0;
+    text-align: center;
+}
+
+.subtítulo {
+    margin: 0;
+    font-size: 30px;
+}
+
+/* Primera palabra */
+#título .contenedor-primera-palabra,
+.subtítulo .contenedor-primera-palabra {
+    display: block;
+    height: 0.9em;
+    font-family: 'Herr von Muellerhoff', cursive;
+    font-size: 3.2em;
+    font-weight: normal;
+    text-align: center;
+}
+
+.primera-letra {
+    font-size: 1.1em;
+}
+
+/* Resto del texto */
+.contenedor-resto-del-texto {
+    display: block;
+    font-family: 'Assistant', sans-serif;
+    font-size: 1.35em;
+    letter-spacing: 0.25em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Resto de la tarjeta */
+#texto-informativo {
+    font-size: 0.7em;
+    letter-spacing: 0.3em;
+}
+
+#contenedor-botón-explorar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 65px;
+}
+
+#contenedor-botón-explorar a {
+    padding: 8px 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8em;
+    letter-spacing: 0.1em;
+    color: #000;
+    border-radius: 3px;
+    background-color: #FFF;
+}
+
+/* Contenedor de la flecha */
+#contenedor-flecha {
+    display: flex;
+    height: 35px;
+}
+
+#contenedor-flecha a {
+    display: block flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+}
+
+/* Artículo de historia */
+.separador {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0px;
+}
+
+.separador + p {
+    text-align: center;
+    font-size: 0.85em;
+    line-height: 1.75em;
+    padding: 0px 30px;
+}
+
+.contenedor-link {
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+}
+
+.contenedor-link a {
+    color: #C4B272;
+    font-size: 0.65em;
+    text-transform: uppercase;
+    text-underline-offset: 0.2em;
+    letter-spacing: 0.1em;
+}
+
+.sección {
+    height: 700px;
+    padding: 10px;
+    background-color: #FFF;
+    display: flex;
+    flex-flow: column;
+}
+
+.sector-texto {
+    flex: 5;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.sector-dos-imágenes {
+    flex: 4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dos-imágenes-contenedor-imagen {
+    height: 300px;
+    background-color: #000;
+    flex: 1;
+    margin: 5px;
+}
+
+.dos-imágenes-contenedor-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Artículo imágenes */
+#sección-imágenes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 800px;
+    padding: 0;
+    background: url("../assets/PNG/página principal/desayuno.png") bottom left / 180%;
+}
+
+#sección-imágenes-img-izquierda {
+    background: url("../assets/PNG/página principal/cereales.png") bottom center / cover;
+}
+
+#sección-imágenes-img-derecha {
+    background: url("../assets/PNG/página principal/cereales-para-desayuno.png") bottom center / cover;
+}
+
+#sección-imágenes-contenedor-subtítulo,
+#sección-imágenes-img-izquierda,
+#sección-imágenes-img-derecha {
+    flex: 1;
+    height: 100%;
+    margin: 0;
+}
+
+#sección-imágenes-contenedor-subtítulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url("../assets/PNG/página principal/desayuno.png") bottom left / cover;
+}
+
+#sección-imágenes-img-izquierda img,
+#sección-imágenes-img-derecha img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Artículo de menú */
+#contenedor-grilla-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#grilla-img {
+    width: 100%;
+}
+
+#grilla-img-línea-1,
+#grilla-img-línea-2 {
+    display: flex;
+    height: 200px;
+    margin: 10px;
+}
+
+.grid-img-contenedor {
+    width: 50%;
+    margin: 0 5px;
+}
+
+#grilla-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#sección-menú {
+    height: auto;
+}
+
+/* Artículo imagen */
+#sección-imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url("../assets/PNG/página principal/mesa con canasto.png") center / cover;
+}
+
+/* Footer */
+#footer-descripción {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 10px;
+    height: 500px;
+    color: #DDD;
+    font-size: 0.8em;
+    background-color: #141414;
+}
+
+#contenedor-subtítulo-footer p {
+    margin: 0;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+#footer-separador {
+    margin: 25px;
+}
+
+#footer-contenedor-sector-boletín label {
+    display: block;
+    margin: 25px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+}
+
+#boletín {
+    display: block;
+    width: 240px;
+    height: 30px;
+    padding: 5px 10px;
+    border: none;
+}
+
+#contenedor-input-boletín {
+    position: relative;
+}
+
+#contenedor-input-boletín::after {
+    position: absolute;
+    display: block;
+    bottom: -20px;
+    right: -255px;
+    content: "";
+    width: 25px;
+    height: 25px;
+    background: url("../assets/SVG/iconos/icono carta.svg");
+}
+
+#footer-información {
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0px;
+    height: 200px;
+    color: #AAA;
+    text-align: center;
+    font-size: 0.8em;
+}
+
+#footer-línea-1 > * {
+    margin: 30px;
+}
+
+#footer-desarrolladora a {
+    color: #C49868;
+    text-decoration: none;
+}
+
+span.información:not(:first-child)::before {
+    content: "•";
+    margin: 0px 7px 0px 5px;
+}
